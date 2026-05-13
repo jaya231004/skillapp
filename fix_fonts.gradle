@@ -1,0 +1,29 @@
+tasks.register("fixFonts") {
+    doLast {
+        File fontDir = project.file("app/src/main/res/font")
+        if (fontDir.exists()) {
+            File mBoldXml = new File(fontDir, "montserrat_bold.xml")
+            File pRegXml = new File(fontDir, "poppins_regular.xml")
+            File mBoldTtf = new File(fontDir, "Montserrat-Bold.ttf")
+            File pRegTtf = new File(fontDir, "Poppins-Regular.ttf")
+            
+            if (mBoldXml.exists()) {
+                println "Deleting " + mBoldXml.name
+                mBoldXml.delete()
+            }
+            if (pRegXml.exists()) {
+                println "Deleting " + pRegXml.name
+                pRegXml.delete()
+            }
+            
+            if (mBoldTtf.exists()) {
+                println "Renaming " + mBoldTtf.name
+                mBoldTtf.renameTo(new File(fontDir, "montserrat_bold.ttf"))
+            }
+            if (pRegTtf.exists()) {
+                println "Renaming " + pRegTtf.name
+                pRegTtf.renameTo(new File(fontDir, "poppins_regular.ttf"))
+            }
+        }
+    }
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#6200EE">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Skills Page 🚀"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:gravity="center"/>
+
+    <AutoCompleteTextView
+        android:id="@+id/skillInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Skill"
+        android:background="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/explainBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Explain Skill"
+        android:backgroundTint="#FFC107"
+        android:textColor="#000000"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/profileBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Go To Profile"
+        android:backgroundTint="#FFC107"
+        android:textColor="#000000"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
